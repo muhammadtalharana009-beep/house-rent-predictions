@@ -1,6 +1,5 @@
-os
 streamlit
 pandas
 numpy
 scikit-learn
-job
+joblib
